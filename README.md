@@ -16,10 +16,10 @@ Keyless, read-only, and free. No account or API key required.
 
 Remote Streamable HTTP MCP server (no account, no API key):
 
-- **Grok and Grok Bot:** add this plugin from the Grok Marketplace, or connect `https://trtcompare.co/api/mcp/grok` under Settings -> Connect Apps -> Add a custom connector.
-- **Cursor:** install from the Cursor Marketplace, or add `https://trtcompare.co/api/mcp/cursor` to your MCP config.
-- **Claude (web and desktop):** Settings -> Connectors -> Add custom connector with `https://trtcompare.co/api/mcp/claude` and no authentication.
-- **Claude Code:** `claude mcp add --transport http trtcompare https://trtcompare.co/api/mcp/claude-code`
+- **Grok and Grok Bot:** add this plugin from the Grok Marketplace, or connect `https://trtcompare.co/api/mcp?client=grok` under Settings -> Connect Apps -> Add a custom connector.
+- **Cursor:** install from the Cursor Marketplace, or add `https://trtcompare.co/api/mcp?client=cursor` to your MCP config.
+- **Claude (web and desktop):** Settings -> Connectors -> Add custom connector with `https://trtcompare.co/api/mcp?client=claude` and no authentication.
+- **Claude Code:** `claude mcp add --transport http trtcompare https://trtcompare.co/api/mcp?client=claude-code`
 
 ## Tools
 
