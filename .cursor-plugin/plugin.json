@@ -1,0 +1,32 @@
+{
+  "name": "trtcompare",
+  "displayName": "TRTcompare.co",
+  "version": "1.0.0",
+  "description": "Live US online TRT, enclomiphene, and hCG clinic prices: first-year all-in costs with memberships and labs counted, state availability, lab-report rules, promo codes, HSA/FSA terms, and 2027 switching savings. Keyless, read-only MCP.",
+  "author": {
+    "name": "TRTcompare.co",
+    "email": "hello@trtcompare.co"
+  },
+  "homepage": "https://trtcompare.co/assistants",
+  "repository": "https://github.com/founden-bot/trtcompare-plugin",
+  "license": "MIT",
+  "keywords": [
+    "trt",
+    "testosterone",
+    "enclomiphene",
+    "hcg",
+    "online-trt",
+    "telehealth",
+    "prices",
+    "price-comparison",
+    "bloodwork",
+    "hsa",
+    "fsa",
+    "health-costs",
+    "mcp",
+    "grok",
+    "cursor"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}

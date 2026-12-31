@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trtcompare": {
+      "type": "http",
+      "url": "https://trtcompare.co/api/mcp/grok"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "trtcompare",
+  "description": "TRTcompare.co's own plugin: live US online TRT, enclomiphene, and hCG clinic prices with memberships and labs counted.",
+  "owner": {
+    "name": "TRTcompare.co",
+    "email": "hello@trtcompare.co"
+  },
+  "plugins": [
+    {
+      "name": "trtcompare",
+      "source": "./",
+      "description": "Live US online TRT, enclomiphene, and hCG clinic prices, first-year all-in costs, lab-report rules, and state availability. Keyless, read-only."
+    }
+  ]
+}
