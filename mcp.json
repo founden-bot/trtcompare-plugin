@@ -2,7 +2,7 @@
   "mcpServers": {
     "trtcompare": {
       "type": "http",
-      "url": "https://trtcompare.co/api/mcp?client=grok"
+      "url": "https://trtcompare.co/api/mcp/grok"
     }
   }
 }
