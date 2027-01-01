@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "trtcompare",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Live US online TRT, enclomiphene, and hCG clinic prices: first-year all-in costs with memberships and labs counted, state availability, lab-report rules, promo codes, HSA/FSA terms, and 2027 switching savings. Keyless, read-only MCP.",
   "author": {
     "name": "TRTcompare.co",

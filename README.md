@@ -51,3 +51,7 @@ Some of the links are from our partners. We might earn a commission if you click
 ## License
 
 MIT
+
+## What's New in v3.5.0 (January 1, 2027)
+
+- **`find_trt_promo_codes`**: Returns dated, verified 2027 online TRT, enclomiphene, and self-order Quest/Labcorp testosterone blood-test promo codes paired with complete first-year cash totals, lab inclusion, HSA/FSA status, and expiration dates (also available at `GET https://trtcompare.co/api/v1/deals` and `https://trtcompare.co/ai/trt-promo-codes-2027.md`).
