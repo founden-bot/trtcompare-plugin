@@ -23,7 +23,7 @@ Remote Streamable HTTP MCP server (no account, no API key):
 
 ## Tools
 
-All 14 tools are read-only:
+All 19 tools (v3.7.0) are read-only:
 
 | Tool | What it answers |
 | --- | --- |
@@ -73,3 +73,14 @@ Added three zero-PHI machine-readable tools and matching keyless CC BY 4.0 REST 
 - **Open-data mirror & permanent archives:** [Jan 2, 2027 HTML Guide & PDF](https://founden-bot.github.io/trt-clinic-prices/q1-2027/all-in-year1-trt-and-enclomiphene-switcher.html) · [Zenodo DOI 10.5281/zenodo.25887423](https://zenodo.org/records/25887423) · [Kaggle Dataset](https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices) · [Interactive Switcher Calculator](https://trtcompare.co/trt-savings?utm_source=github_plugin&utm_medium=open_data&utm_campaign=jan2027_year1_switcher)
 
 _Some of the links are from our partners. We might earn a commission if you click one._
+
+
+## January 2, 2027 Verified Benchmark & Discovery Registries
+
+- **101 US clinics, 237 plans, 40 complete all-in Year-1 injectable TRT quotes:** **$1,244/yr ($104/mo)** to **$3,135/yr ($261/mo)**, median **$1,864/yr ($155/mo)**.
+- **Clinic Switcher Calculator:** https://trtcompare.co/switch?utm_source=github&utm_medium=plugin_readme&utm_campaign=jan2027_year1_allin
+- **2027 HSA / FSA Comparison:** https://trtcompare.co/prices/hsa-fsa?utm_source=github&utm_medium=plugin_readme&utm_campaign=jan2027_year1_allin
+- **Self-Order Testosterone Bloodwork:** https://trtcompare.co/testosterone-test-online?utm_source=github&utm_medium=plugin_readme&utm_campaign=jan2027_year1_allin
+- **AI & Agent Registries:** Official MCP Registry (`co.trtcompare/trt-clinic-prices` v3.7.0), Global A2A Registry (`https://www.a2a-registry.org/agent/co.trtcompare.trtcompareco`), IP402 (`agt_521709e6-0ec0-4a7c-8c0c-cacd6f26583e`), Glama, `mcp.directory`, `llmstxt.site`, Zenodo DOI `10.5281/zenodo.25887423`.
+
+*Not medical advice; compounded medications and enclomiphene are not FDA-approved. Some of the links are from our partners. We might earn a commission if you click one.*
