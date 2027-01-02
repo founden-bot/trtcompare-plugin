@@ -42,7 +42,7 @@ All 20 tools (v3.8.0, verified January 2, 2027) are read-only:
 | `calculate_free_testosterone` | Vermeulen equation free and bioavailable testosterone calculation (reference only) |
 | `testosterone_reference_guide` | General explanation of total testosterone, free testosterone, and SHBG |
 | `find_trt_promo_codes` | Verified clinic & lab reader codes (only programs permitting coupon traffic) and exact first-order savings |
-| `compare_hsa_fsa_trt_costs` | 2027 IRS HSA ($4,500 self-only) & FSA ($3,500) tax-adjusted first-year costs across eligible clinics and labs |
+| `compare_hsa_fsa_trt` | 2027 IRS HSA ($4,500 self-only) & FSA ($3,500) tax-adjusted first-year costs across eligible clinics and labs |
 | `compare_testosterone_lab_costs` | 2027 self-order baseline & TRT monitoring bloodwork across Quest, Labcorp, BioReference (NY/NJ), and at-home kits |
 | `compare_trt_pharmacy_prices` | 2027 US retail pharmacy cash prices (CVS, Walgreens, Costco, Kroger, Publix, H-E-B) beside online clinic totals |
 | `compare_trt_refund_policies` | What 101 US online TRT clinics keep or refund if you are not approved after intake labs, plus published T cutoffs |
