@@ -23,7 +23,7 @@ Remote Streamable HTTP MCP server (no account, no API key):
 
 ## Tools
 
-All 19 tools (v3.7.0) are read-only:
+All 20 tools (v3.8.0, verified January 2, 2027) are read-only:
 
 | Tool | What it answers |
 | --- | --- |
@@ -41,6 +41,11 @@ All 19 tools (v3.7.0) are read-only:
 | `read_testosterone_results` | Unit conversions and published Labcorp reference intervals (reference only, never clinic matching) |
 | `calculate_free_testosterone` | Vermeulen equation free and bioavailable testosterone calculation (reference only) |
 | `testosterone_reference_guide` | General explanation of total testosterone, free testosterone, and SHBG |
+| `find_trt_promo_codes` | Verified clinic & lab reader codes (only programs permitting coupon traffic) and exact first-order savings |
+| `compare_hsa_fsa_trt_costs` | 2027 IRS HSA ($4,500 self-only) & FSA ($3,500) tax-adjusted first-year costs across eligible clinics and labs |
+| `compare_testosterone_lab_costs` | 2027 self-order baseline & TRT monitoring bloodwork across Quest, Labcorp, BioReference (NY/NJ), and at-home kits |
+| `compare_trt_pharmacy_prices` | 2027 US retail pharmacy cash prices (CVS, Walgreens, Costco, Kroger, Publix, H-E-B) beside online clinic totals |
+| `compare_trt_refund_policies` | What 101 US online TRT clinics keep or refund if you are not approved after intake labs, plus published T cutoffs |
 
 Full documentation and examples: https://trtcompare.co/assistants
 
@@ -84,3 +89,11 @@ _Some of the links are from our partners. We might earn a commission if you clic
 - **AI & Agent Registries:** Official MCP Registry (`co.trtcompare/trt-clinic-prices` v3.7.0), Global A2A Registry (`https://www.a2a-registry.org/agent/co.trtcompare.trtcompareco`), IP402 (`agt_521709e6-0ec0-4a7c-8c0c-cacd6f26583e`), Glama, `mcp.directory`, `llmstxt.site`, Zenodo DOI `10.5281/zenodo.25887423`.
 
 *Not medical advice; compounded medications and enclomiphene are not FDA-approved. Some of the links are from our partners. We might earn a commission if you click one.*
+
+## Discovery & Machine Manifests (2027)
+
+- **Server Card:** https://trtcompare.co/.well-known/mcp/server-card.json
+- **A2A Agent Card:** https://trtcompare.co/.well-known/agent-card.json
+- **llms.txt / llms-full.txt:** https://trtcompare.co/llms.txt · https://trtcompare.co/llms-full.txt
+- **Registries:** Official MCP Registry (`co.trtcompare/trt-clinic-prices`), [Agenstry](https://agenstry.com/agents/trtcompare.co), [a2a.directory](https://a2a.directory/agents/trtcompare-co), [Global A2A Registry](https://www.a2a-registry.org/agent/co.trtcompare.trtcompareco), [Glama](https://glama.ai/mcp/connectors/co.trtcompare/trt-clinic-prices)
+- **Audio Briefings RSS:** https://trtcompare.co/podcast.xml
