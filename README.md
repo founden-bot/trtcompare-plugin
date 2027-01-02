@@ -57,3 +57,10 @@ MIT
 - **`find_trt_promo_codes`**: Returns dated, verified 2027 online TRT, enclomiphene, and self-order Quest/Labcorp testosterone blood-test promo codes paired with complete first-year cash totals, lab inclusion, HSA/FSA status, and expiration dates (also available at `GET https://trtcompare.co/api/v1/deals` and `https://trtcompare.co/ai/trt-promo-codes-2027.md`).
 
 - `compare_cash_trt_after_insurance_denial` (MCP v3.6.0): Compare 2027 deductible resets and insurance denials against cash-pay online TRT, compounded enclomiphene, outside-lab clinics, and self-order baseline Quest/Labcorp blood tests (zero PHI). Live API: `GET https://trtcompare.co/api/v1/insurance-denial`.
+
+## v1.3.0 (MCP v3.7.0 — January 2, 2027)
+
+Added three zero-PHI machine-readable tools and matching keyless CC BY 4.0 REST endpoints:
+- `compare_hsa_fsa_trt` (`GET https://trtcompare.co/api/v1/hsa-fsa`): 2027 IRS HSA ($4,500/$9,000) & FSA ($3,500) limits, card-accepted online TRT/enclomiphene clinics & self-order labs, and marginal tax-rate after-tax savings.
+- `compare_testosterone_lab_costs` (`GET https://trtcompare.co/api/v1/labs`): Quest, Labcorp, BioReference (NY/NJ), and at-home testosterone panels & TRT monitoring costs beside labs-included and outside-lab online clinics.
+- `compare_trt_pharmacy_prices` (`GET https://trtcompare.co/api/v1/pharmacy-prices`): Retail pharmacy cash coupon prices (CVS, Walgreens, Costco, Kroger, Publix, H-E-B, Albertsons via Rx.com & SingleCare + CMS NADAC), brand cash programs, monitoring labs, and supplies beside all-in online clinics. Paired Markdown brief: `https://trtcompare.co/ai/trt-pharmacy-prices-2027.md`.
