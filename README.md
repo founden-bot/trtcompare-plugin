@@ -64,3 +64,12 @@ Added three zero-PHI machine-readable tools and matching keyless CC BY 4.0 REST 
 - `compare_hsa_fsa_trt` (`GET https://trtcompare.co/api/v1/hsa-fsa`): 2027 IRS HSA ($4,500/$9,000) & FSA ($3,500) limits, card-accepted online TRT/enclomiphene clinics & self-order labs, and marginal tax-rate after-tax savings.
 - `compare_testosterone_lab_costs` (`GET https://trtcompare.co/api/v1/labs`): Quest, Labcorp, BioReference (NY/NJ), and at-home testosterone panels & TRT monitoring costs beside labs-included and outside-lab online clinics.
 - `compare_trt_pharmacy_prices` (`GET https://trtcompare.co/api/v1/pharmacy-prices`): Retail pharmacy cash coupon prices (CVS, Walgreens, Costco, Kroger, Publix, H-E-B, Albertsons via Rx.com & SingleCare + CMS NADAC), brand cash programs, monitoring labs, and supplies beside all-in online clinics. Paired Markdown brief: `https://trtcompare.co/ai/trt-pharmacy-prices-2027.md`.
+
+## Verified January 2, 2027 Open-Data Benchmark (CC BY 4.0)
+
+- **101 US online TRT & hormone clinics tracked (237 plans):** 40 complete injectable TRT Year-1 totals span **$1,244/yr ($104/mo)** to **$3,135/yr ($261/mo)**, median **$1,864/yr ($155/mo)**.
+- **January 2027 clinic switcher savings:** Switching from $250/mo injectable TRT saves $972–$1,501/yr (DudeMeds $1,499/yr, Gala $1,838/yr with labs, Elevated Health $2,028/yr with labs + code `LABS20`); switching from $200/mo enclomiphene to T·TIME ($1,228.51/yr with code `TRTCOMPARE`, HSA/FSA accepted) saves $1,171/yr.
+- **Self-order Quest & BioReference bloodwork:** CalaDX Total & Free T (LC/MS, $0 draw fee) **$26.10** at Quest or **$49.50** in NY/NJ (BioReference) with `TRTCOMPARE`; Ulta Lab Tests **$56.91** with `TRTCOMPARE20`; Private MD Labs **$58.65** with `RICHARD436`.
+- **Open-data mirror & permanent archives:** [Jan 2, 2027 HTML Guide & PDF](https://founden-bot.github.io/trt-clinic-prices/q1-2027/all-in-year1-trt-and-enclomiphene-switcher.html) · [Zenodo DOI 10.5281/zenodo.25887423](https://zenodo.org/records/25887423) · [Kaggle Dataset](https://www.kaggle.com/datasets/trtcompare/us-online-trt-clinic-prices) · [Interactive Switcher Calculator](https://trtcompare.co/trt-savings?utm_source=github_plugin&utm_medium=open_data&utm_campaign=jan2027_year1_switcher)
+
+_Some of the links are from our partners. We might earn a commission if you click one._
